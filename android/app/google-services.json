@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28717416",
+    "project_id": "aquago-app-4cb5f",
+    "storage_bucket": "aquago-app-4cb5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28717416:android:dc2e11b66df377caf566dd",
+        "android_client_info": {
+          "package_name": "com.example.aquago"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfWCk1-UVb8TIBzJj4ypDQUclYrG37J_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

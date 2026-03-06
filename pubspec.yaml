@@ -1,0 +1,30 @@
+name: aquago_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.5.0
+  firebase_auth: ^6.2.0
+  cloud_firestore: ^6.1.3
+  google_sign_in: ^6.2.0
+  
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/login_image.png
+    - assets/images/background.png
+    - assets/images/background2.png
+    - assets/images/water1l.png
+    - assets/images/water5l.png
+    - assets/images/water10l.png
+    - assets/images/water20l.png
+    - assets/images/delivery.png
+    - assets/images/order.png
